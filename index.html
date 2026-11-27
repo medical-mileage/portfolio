@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LP・Webサイト制作 ポートフォリオ</title>
+<meta name="description" content="スマホで見やすく、問い合わせにつながるLP・小規模サイトを、AIを活用してスピード制作します。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&family=Inter:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#fafaf7;--ink:#17171a;--sub:#66666f;--line:#e6e6e0;--card:#fff;--accent:#2f5bff;--accent-l:#e9eeff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans JP",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.inter{font-family:Inter,sans-serif}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:68px}
+.logo{font-family:Inter;font-weight:900;font-size:19px;letter-spacing:-.01em;text-decoration:none}
+.logo i{font-style:normal;color:var(--accent)}
+header nav{display:flex;gap:22px;font-size:14px}
+header nav a{text-decoration:none;color:var(--sub)}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:12px;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.blue{background:var(--accent)}
+
+.hero{padding:72px 20px 64px}
+.hero .tag{display:inline-block;background:var(--accent-l);color:var(--accent);font-weight:700;font-size:13px;padding:5px 14px;border-radius:999px;margin-bottom:18px}
+.hero h1{font-size:clamp(32px,5.4vw,58px);line-height:1.3;font-weight:900;letter-spacing:-.01em}
+.hero h1 span{color:var(--accent)}
+.hero p{color:var(--sub);max-width:600px;margin:22px 0 30px;font-size:17px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:640px;margin-top:40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.stat b{display:block;font-family:Inter;font-size:26px;line-height:1.2}
+.stat span{font-size:13px;color:var(--sub)}
+
+section{padding:80px 0}
+.sh{margin-bottom:36px}
+.sh .en{font-family:Inter;font-weight:900;font-size:13px;letter-spacing:.15em;color:var(--accent)}
+.sh h2{font-size:clamp(24px,3.2vw,32px);font-weight:900;line-height:1.4}
+.sh p{color:var(--sub);margin-top:6px}
+
+.works{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.work{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;text-decoration:none;display:flex;flex-direction:column;transition:transform .2s,box-shadow .2s}
+.work:hover{transform:translateY(-4px);box-shadow:0 18px 40px rgba(20,20,40,.08)}
+.thumb{aspect-ratio:16/10;position:relative;overflow:hidden;display:grid;place-items:center;padding:18px}
+.thumb .mini{width:100%;height:100%;border-radius:8px;box-shadow:0 10px 30px rgba(0,0,0,.18);overflow:hidden;display:flex;flex-direction:column}
+.mini .bar{height:10px;background:rgba(255,255,255,.6);display:flex;gap:3px;padding:3px 5px}
+.mini .bar i{width:4px;height:4px;border-radius:50%;background:rgba(0,0,0,.25)}
+.mini .body{flex:1;padding:12px;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.mini .h{font-weight:900;font-size:15px;line-height:1.35}
+.mini .l{height:5px;border-radius:3px;opacity:.35;background:currentColor;width:80%}
+.mini .l.s{width:55%}
+.mini .c{margin-top:4px;width:44%;height:14px;border-radius:999px}
+.t1{background:#e6efe5}.t1 .mini{background:#f7f3ec;color:#2f2a24}.t1 .c{background:#06c755}
+.t2{background:#2b211b}.t2 .mini{background:radial-gradient(circle at 70% 40%,#5a4232,#1f1915);color:#f4ece1;font-family:serif}.t2 .c{background:transparent;border:1px solid #c9a063}
+.t3{background:#e9e4ff}.t3 .mini{background:#0d1330;color:#fff}.t3 .c{background:#c6f432}.t3 .h b{color:#c6f432}
+.t4{background:#eef3fb}.t4 .mini{background:#fff;color:#123}.t4 .c{background:#1f6feb}
+.t5{background:#fdf1e7}.t5 .mini{background:#fffaf4;color:#432}.t5 .c{background:#e8743b}
+.t6{background:#eaf6f3}.t6 .mini{background:#fff;color:#123}.t6 .c{background:#1a9c84}
+.work .meta{padding:18px 20px 20px;flex:1;display:flex;flex-direction:column}
+.work .kind{font-size:12px;color:var(--accent);font-weight:700}
+.work h3{font-size:17px;margin:2px 0 6px}
+.work p{font-size:14px;color:var(--sub);flex:1}
+.work .chips{display:flex;gap:6px;flex-wrap:wrap;margin-top:12px}
+.work .chips span{font-size:11px;background:var(--bg);border:1px solid var(--line);padding:2px 9px;border-radius:999px;color:var(--sub)}
+.work .go{margin-top:14px;font-weight:700;font-size:14px}
+.work .go::after{content:" →"}
+
+.strengths{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.str{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;gap:18px}
+.str .n{flex:none;width:44px;height:44px;border-radius:12px;background:var(--ink);color:#fff;display:grid;place-items:center;font-family:Inter;font-weight:900}
+.str h3{font-size:17px;margin-bottom:4px}
+.str p{font-size:14px;color:var(--sub)}
+
+.price-sec{background:var(--ink);color:#fff}
+.price-sec .sh p{color:#aaaab5}
+.plans{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.plan{background:#232329;border:1px solid #33333c;border-radius:18px;padding:26px}
+.plan.rec{background:#fff;color:var(--ink);border:0}
+.plan .lab{font-size:12px;font-weight:700;color:#9aa6ff}
+.plan.rec .lab{color:var(--accent)}
+.plan h3{font-size:18px;margin:2px 0 4px}
+.plan .yen{font-family:Inter;font-weight:900;font-size:32px}
+.plan .yen small{font-family:"Noto Sans JP";font-size:13px;font-weight:500;opacity:.7}
+.plan ul{list-style:none;font-size:14px;margin-top:12px;opacity:.9}
+.plan li{padding:6px 0;border-top:1px solid rgba(128,128,140,.25)}
+.price-note{font-size:13px;color:#aaaab5;margin-top:18px}
+
+.flow{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;counter-reset:s}
+.fs{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 16px}
+.fs::before{counter-increment:s;content:counter(s);font-family:Inter;font-weight:900;color:var(--accent);font-size:22px}
+.fs h3{font-size:15px;margin:2px 0}
+.fs p{font-size:13px;color:var(--sub)}
+
+.contact{text-align:center;background:var(--accent-l);border-radius:26px;padding:56px 24px;margin:0 20px 60px}
+.contact h2{font-size:clamp(22px,3vw,30px);font-weight:900;line-height:1.5}
+.contact p{color:var(--sub);margin:10px 0 24px}
+footer{text-align:center;color:var(--sub);font-size:12px;padding-bottom:40px}
+
+@media (max-width:860px){
+  header nav{display:none}
+  .hero{padding:40px 20px 48px}
+  .works,.plans{grid-template-columns:1fr}
+  .strengths{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  section{padding:60px 0}
+}
+@media (max-width:420px){.stats{grid-template-columns:1fr 1fr 1fr;gap:8px}.stat{padding:12px}.stat b{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="logo" href="#">KETO<i>.</i>WEB</a><nav><a href="#works">制作実績</a><a href="#strength">強み</a><a href="#price">料金</a><a href="#flow">流れ</a></nav></div></header>
+
+<div class="wrap hero">
+  <span class="tag">LP・小規模サイト制作</span>
+  <h1>スマホで見やすく、<br><span>問い合わせにつながる</span><br>ページをつくります。</h1>
+  <p>デザイン・文章構成・コーディングまでひとりで対応。AIを活用した制作フローで、相談から公開までをスピーディーに進めます。</p>
+  <a href="#contact" class="btn blue">制作のご相談はこちら</a>
+  <div class="stats">
+    <div class="stat"><b>最短5日</b><span>LP1ページの納品</span></div>
+    <div class="stat"><b>修正2回</b><span>まで料金内</span></div>
+    <div class="stat"><b>スマホ最適</b><span>全ページ対応</span></div>
+  </div>
+</div>
+
+<section id="works" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sh"><div class="en">WORKS</div><h2>制作実績</h2><p>業種別のサンプルLPと、自分で企画・運営しているWebサービスです。</p></div>
+    <div class="works">
+      <a class="work" href="samples/seitai/index.html" target="_blank">
+        <div class="thumb t1"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">その肩こり、<br>姿勢のクセから</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">サンプルLP／整体院</div><h3>整体院 こもれび</h3><p>初回体験への予約がゴール。悩みチェック→理由→料金→声→FAQの王道構成。スマホ下部に予約ボタンを固定。</p><div class="chips"><span>LINE予約導線</span><span>LP</span><span>架空店舗</span></div><div class="go">サイトを見る</div></div>
+      </a>
+      <a class="work" href="samples/cafe/index.html" target="_blank">
+        <div class="thumb t2"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">一杯ぶんの<br>静かな時間を。</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">サンプルLP／カフェ</div><h3>喫茶 ともしび</h3><p>お店の世界観を伝えるブランディング型。お品書き風メニュー、季節限定の訴求、時間帯ごとの過ごし方。</p><div class="chips"><span>世界観づくり</span><span>メニュー</span><span>架空店舗</span></div><div class="go">サイトを見る</div></div>
+      </a>
+      <a class="work" href="samples/course/index.html" target="_blank">
+        <div class="thumb t3"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">毎日<b>1時間</b>を<br>取り戻す3週間。</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">サンプルLP／オンライン講座</div><h3>AI時短ブートキャンプ</h3><p>申し込みがゴールのセールス型。ビフォーアフター、カリキュラム、料金プラン比較、返金保証で背中を押す構成。</p><div class="chips"><span>セールスLP</span><span>料金比較</span><span>架空講座</span></div><div class="go">サイトを見る</div></div>
+      </a>
+      <a class="work" href="https://mile-value-checker.medical-mileage.workers.dev" target="_blank">
+        <div class="thumb t4"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">マイル価値<br>チェッカー</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">自主制作／Webアプリ</div><h3>マイル計算アプリ</h3><p>特典航空券の「1マイルあたりの価値」を計算できるWebアプリ。企画・設計・公開・運用まで担当。</p><div class="chips"><span>Next.js</span><span>計算ツール</span><span>運用中</span></div><div class="go">サイトを見る</div></div>
+      </a>
+      <a class="work" href="https://tokuten-hiraku.medical-mileage.workers.dev" target="_blank">
+        <div class="thumb t5"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">特典ひらく日<br>カレンダー</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">自主制作／Webサービス</div><h3>特典ひらく日カレンダー</h3><p>航空券の予約開始日を日付から逆算して表示するサービス。データ設計から公開まで担当。</p><div class="chips"><span>カレンダーUI</span><span>自動計算</span><span>運用中</span></div><div class="go">サイトを見る</div></div>
+      </a>
+      <a class="work" href="https://medical-mileage.github.io" target="_blank">
+        <div class="thumb t6"><div class="mini"><div class="bar"><i></i><i></i><i></i></div><div class="body"><div class="h">情報まとめ<br>ハブサイト</div><div class="l"></div><div class="l s"></div><div class="c"></div></div></div></div>
+        <div class="meta"><div class="kind">自主制作／サイト</div><h3>マイル・ポイ活ハブサイト</h3><p>SNSやブログの情報を集約するサイト。データは毎日自動更新される仕組みを構築。</p><div class="chips"><span>自動更新</span><span>GitHub Pages</span><span>運用中</span></div><div class="go">サイトを見る</div></div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section id="strength">
+  <div class="wrap">
+    <div class="sh"><div class="en">STRENGTH</div><h2>選ばれる理由</h2></div>
+    <div class="strengths">
+      <div class="str"><div class="n">01</div><div><h3>スピード納品</h3><p>AIを組み込んだ制作フローで、たたき台を早く出し、確認と修正に時間をかけます。</p></div></div>
+      <div class="str"><div class="n">02</div><div><h3>文章構成から提案</h3><p>「何を書けばいいかわからない」状態からでも大丈夫。ヒアリングをもとに構成と文章まで作ります。</p></div></div>
+      <div class="str"><div class="n">03</div><div><h3>スマホで見やすい</h3><p>見る人の多くはスマホ。指で押しやすいボタン、読みやすい文字サイズを最初から設計します。</p></div></div>
+      <div class="str"><div class="n">04</div><div><h3>公開・運用までサポート</h3><p>サーバーやドメインの設定、公開後のちょっとした更新もご相談ください。</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="price-sec" id="price">
+  <div class="wrap">
+    <div class="sh"><div class="en" style="color:#9aa6ff">PRICE</div><h2>料金の目安</h2><p>内容をうかがってお見積もりします（税込・目安）。</p></div>
+    <div class="plans">
+      <div class="plan"><div class="lab">コーディングのみ</div><h3>デザインありの実装</h3><div class="yen">¥15,000<small>〜</small></div><ul><li>デザインデータからHTML化</li><li>スマホ対応</li><li>修正2回まで</li></ul></div>
+      <div class="plan rec"><div class="lab">おすすめ</div><h3>LP まるごと制作</h3><div class="yen">¥30,000<small>〜</small></div><ul><li>構成・文章・デザイン・実装</li><li>スマホ対応・公開サポート</li><li>修正2回まで</li></ul></div>
+      <div class="plan"><div class="lab">小規模サイト</div><h3>3〜5ページのサイト</h3><div class="yen">¥60,000<small>〜</small></div><ul><li>トップ＋下層ページ</li><li>お問い合わせフォーム</li><li>修正2回まで</li></ul></div>
+    </div>
+    <p class="price-note">※ 写真撮影・有料素材・サーバー／ドメイン費用は別途。</p>
+  </div>
+</section>
+
+<section id="flow">
+  <div class="wrap">
+    <div class="sh"><div class="en">FLOW</div><h2>ご依頼の流れ</h2></div>
+    <div class="flow">
+      <div class="fs"><h3>ご相談</h3><p>目的・ターゲット・ご予算をうかがいます。</p></div>
+      <div class="fs"><h3>お見積もり</h3><p>内容と納期を確定します。</p></div>
+      <div class="fs"><h3>構成案</h3><p>ページの流れと文章のたたき台を共有。</p></div>
+      <div class="fs"><h3>制作・修正</h3><p>デザインと実装。確認して調整します。</p></div>
+      <div class="fs"><h3>公開</h3><p>公開作業までサポートします。</p></div>
+    </div>
+  </div>
+</section>
+
+<div class="contact" id="contact">
+  <h2>まずはお気軽にご相談ください。</h2>
+  <p>「こんなページが作れる？」という段階でも大丈夫です。</p>
+  <a href="#" class="btn blue">クラウドワークスでメッセージを送る</a>
+</div>
+<footer>© KETO.WEB</footer>
+</body>
+</html>

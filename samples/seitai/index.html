@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>整体院 こもれび｜肩こり・腰痛の根本改善（サンプル）</title>
+<meta name="description" content="デスクワークの肩こり・腰痛に。姿勢から整える完全予約制の整体院（制作サンプル・架空の店舗です）">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;500;700&family=Zen+Old+Mincho:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f7f3ec; --paper:#fffdf9; --ink:#2f2a24; --sub:#6f665b; --line:#e5dccd;
+  --green:#4f7a5a; --green-d:#3c5f45; --green-l:#e6efe5; --accent:#d98b4f; --line-green:#06c755;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Zen Kaku Gothic New",system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.85;font-size:16px;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.serif{font-family:"Zen Old Mincho",serif}
+.sample-bar{background:var(--ink);color:#fff;font-size:12px;text-align:center;padding:6px 12px;letter-spacing:.05em}
+
+/* header */
+header{position:sticky;top:0;z-index:20;background:rgba(247,243,236,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:.08em;text-decoration:none}
+.logo small{display:block;font-size:10px;color:var(--sub);letter-spacing:.2em;font-weight:500}
+nav{display:flex;gap:24px;font-size:14px}
+nav a{text-decoration:none;color:var(--sub)}
+nav a:hover{color:var(--green)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:999px;font-weight:700;text-decoration:none;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn-line{background:var(--line-green);color:#fff;padding:16px 32px;box-shadow:0 6px 18px rgba(6,199,85,.28)}
+.btn-tel{background:var(--paper);color:var(--green-d);border:2px solid var(--green);padding:14px 30px}
+.btn-sm{padding:9px 18px;font-size:14px}
+
+/* hero */
+.hero{position:relative;overflow:hidden;padding:72px 0 88px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.eyebrow{display:inline-block;background:var(--green-l);color:var(--green-d);font-weight:700;font-size:13px;padding:6px 14px;border-radius:999px;margin-bottom:20px}
+.hero h1{font-size:clamp(30px,4.6vw,48px);line-height:1.45;letter-spacing:.04em;margin-bottom:20px}
+.hero h1 em{font-style:normal;background:linear-gradient(transparent 62%,#f3d3b4 62%)}
+.hero p.lead{color:var(--sub);margin-bottom:28px}
+.hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:24px}
+.offer{display:flex;align-items:center;gap:14px;background:var(--paper);border:1px dashed var(--accent);border-radius:14px;padding:14px 18px;max-width:440px}
+.offer b{font-size:28px;color:var(--accent);line-height:1}
+.offer s{color:var(--sub);font-size:13px}
+.offer span{font-size:13px;color:var(--sub)}
+.hero-visual{position:relative;aspect-ratio:1/1;border-radius:46% 54% 40% 60%/55% 45% 55% 45%;background:radial-gradient(circle at 30% 30%,#dfe9dc,#b9cfb6 60%,#9bb896);display:grid;place-items:center}
+.hero-visual svg{width:72%}
+.badge{position:absolute;background:var(--paper);border-radius:14px;padding:10px 14px;box-shadow:0 10px 30px rgba(60,50,30,.12);font-size:13px;line-height:1.5}
+.badge b{display:block;font-size:20px;color:var(--green-d)}
+.badge.b1{left:-8px;bottom:14%}
+.badge.b2{right:-4px;top:10%}
+
+section{padding:88px 0}
+.sec-head{text-align:center;margin-bottom:48px}
+.sec-head .en{color:var(--green);font-size:12px;letter-spacing:.3em;font-weight:700}
+.sec-head h2{font-size:clamp(24px,3.4vw,34px);line-height:1.5;margin-top:6px}
+
+/* worries */
+.worries{background:var(--paper)}
+.check-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;max-width:760px;margin:0 auto}
+.check{display:flex;gap:12px;align-items:flex-start;background:var(--bg);border-radius:12px;padding:16px 18px;font-weight:500}
+.check i{flex:none;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-style:normal;font-size:13px;margin-top:2px}
+.worries .answer{text-align:center;margin-top:40px;font-size:clamp(20px,2.6vw,26px);line-height:1.7}
+.worries .answer b{color:var(--green-d)}
+
+/* reasons */
+.reasons{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.reason{background:var(--paper);border-radius:20px;padding:32px 26px;border:1px solid var(--line)}
+.reason .num{font-family:"Zen Old Mincho",serif;font-size:44px;color:var(--green);line-height:1;opacity:.85}
+.reason h3{font-size:19px;margin:14px 0 10px;line-height:1.5}
+.reason p{color:var(--sub);font-size:15px}
+
+/* flow */
+.flow-sec{background:var(--green-d);color:#fff}
+.flow-sec .sec-head .en{color:#bcd6c0}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:f}
+.step{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:16px;padding:24px 20px;position:relative}
+.step::before{counter-increment:f;content:"STEP " counter(f);font-size:11px;letter-spacing:.2em;color:#bcd6c0;font-weight:700}
+.step h3{font-size:17px;margin:8px 0 6px}
+.step p{font-size:14px;color:#dbe7dd}
+
+/* price */
+.price-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:24px;max-width:820px;margin:0 auto}
+.price{background:var(--paper);border-radius:20px;padding:32px;border:1px solid var(--line);position:relative}
+.price.pop{border:2px solid var(--accent)}
+.price .tag{position:absolute;top:-13px;left:24px;background:var(--accent);color:#fff;font-size:12px;font-weight:700;padding:4px 12px;border-radius:999px}
+.price h3{font-size:18px}
+.price .yen{font-size:38px;font-weight:700;margin:6px 0;color:var(--ink)}
+.price .yen small{font-size:14px;color:var(--sub);font-weight:500}
+.price ul{list-style:none;color:var(--sub);font-size:14px}
+.price li::before{content:"・"}
+.price-note{text-align:center;color:var(--sub);font-size:13px;margin-top:20px}
+
+/* voices */
+.voices{background:var(--paper)}
+.voice-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.voice{background:var(--bg);border-radius:18px;padding:26px}
+.voice .who{display:flex;align-items:center;gap:12px;margin-bottom:12px}
+.avatar{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;color:#fff}
+.voice .who small{display:block;color:var(--sub);font-size:12px}
+.voice p{font-size:15px}
+.disclaim{text-align:center;color:var(--sub);font-size:12px;margin-top:16px}
+
+/* faq */
+.faq{max-width:760px;margin:0 auto}
+details{background:var(--paper);border-radius:14px;margin-bottom:12px;border:1px solid var(--line)}
+summary{cursor:pointer;list-style:none;padding:18px 52px 18px 22px;font-weight:700;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q";color:var(--green);margin-right:10px;font-family:"Zen Old Mincho",serif}
+summary::after{content:"+";position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:22px;color:var(--green)}
+details[open] summary::after{content:"−"}
+details p{padding:0 22px 20px 46px;color:var(--sub)}
+
+/* access */
+.access{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:stretch}
+.map{border-radius:20px;background:repeating-linear-gradient(0deg,#e9e2d4 0 1px,transparent 1px 40px),repeating-linear-gradient(90deg,#e9e2d4 0 1px,transparent 1px 40px),#f1ebdf;position:relative;min-height:280px}
+.map::after{content:"";position:absolute;left:50%;top:46%;width:28px;height:28px;border-radius:50% 50% 50% 0;background:var(--accent);transform:translate(-50%,-50%) rotate(-45deg);box-shadow:0 6px 14px rgba(0,0,0,.2)}
+.map span{position:absolute;left:12px;bottom:10px;font-size:12px;color:var(--sub)}
+.info{background:var(--paper);border-radius:20px;padding:28px;border:1px solid var(--line)}
+.info dl{display:grid;grid-template-columns:88px 1fr;row-gap:12px;font-size:15px}
+.info dt{color:var(--green-d);font-weight:700}
+
+/* cta */
+.cta{background:linear-gradient(135deg,#4f7a5a,#2f4d37);color:#fff;text-align:center;border-radius:28px;padding:56px 24px;margin:0 20px}
+.cta h2{font-size:clamp(22px,3vw,30px);line-height:1.6;margin-bottom:10px}
+.cta p{color:#dbe7dd;margin-bottom:24px}
+footer{text-align:center;color:var(--sub);font-size:12px;padding:40px 20px 110px}
+
+.mobile-cta{display:none}
+
+@media (max-width:820px){
+  nav{display:none}
+  .hero{padding:40px 0 56px}
+  .hero .wrap{grid-template-columns:1fr;gap:32px}
+  .hero-visual{max-width:360px;margin:0 auto;width:100%}
+  section{padding:64px 0}
+  .check-grid,.reasons,.price-grid,.voice-grid,.access{grid-template-columns:1fr}
+  .flow{grid-template-columns:1fr 1fr}
+  .mobile-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;gap:8px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,253,249,.96);border-top:1px solid var(--line)}
+  .mobile-cta .btn{flex:1;padding:13px 8px;font-size:15px}
+  header .btn{display:none}
+}
+@media (max-width:420px){.flow{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="sample-bar">これは制作サンプルです。店舗名・料金・お客様の声などはすべて架空です。</div>
+
+<header>
+  <div class="wrap">
+    <a href="#" class="logo">
+      <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><circle cx="17" cy="17" r="17" fill="#4f7a5a"/><path d="M17 8c4 4 6 8 0 18-6-10-4-14 0-18z" fill="#e6efe5"/></svg>
+      <span>整体院 こもれび<small>KOMOREBI BODY CARE</small></span>
+    </a>
+    <nav><a href="#reason">選ばれる理由</a><a href="#flow">施術の流れ</a><a href="#price">料金</a><a href="#faq">よくある質問</a><a href="#access">アクセス</a></nav>
+    <a href="#cta" class="btn btn-line btn-sm">LINEで予約</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">デスクワークの肩こり・腰痛専門</span>
+      <h1 class="serif">その肩こり、<br><em>姿勢のクセ</em>から<br>ほどいていきます。</h1>
+      <p class="lead">もみほぐしで一時的に楽になるのではなく、毎日の座り方・立ち方まで一緒に見直す完全予約制の整体院です。ボキボキしない、やさしい施術。</p>
+      <div class="hero-cta">
+        <a href="#cta" class="btn btn-line">LINEで空き状況を見る</a>
+        <a href="#cta" class="btn btn-tel">電話で予約する</a>
+      </div>
+      <div class="offer">
+        <div><span>初回限定 体験コース</span><br><b>¥3,980</b> <s>通常 ¥7,700</s></div>
+        <span>カウンセリング<br>＋姿勢チェック込み</span>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="46" r="20" fill="#fffdf9"/>
+        <path d="M100 68c-22 0-34 14-34 34v36h68v-36c0-20-12-34-34-34z" fill="#fffdf9"/>
+        <path d="M100 70v64" stroke="#d98b4f" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 9"/>
+        <path d="M60 160h80" stroke="#fffdf9" stroke-width="8" stroke-linecap="round"/>
+        <circle cx="60" cy="96" r="7" fill="#d98b4f" opacity=".85"/><circle cx="140" cy="96" r="7" fill="#d98b4f" opacity=".85"/>
+      </svg>
+      <div class="badge b1"><b>完全個室</b>1対1でじっくり</div>
+      <div class="badge b2"><b>駅徒歩3分</b>仕事帰りもOK</div>
+    </div>
+  </div>
+</section>
+
+<section class="worries">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">CHECK</div><h2 class="serif">こんなお悩み、ありませんか？</h2></div>
+    <div class="check-grid">
+      <div class="check"><i>✓</i>夕方になると肩がガチガチに固まる</div>
+      <div class="check"><i>✓</i>マッサージに行っても数日で戻ってしまう</div>
+      <div class="check"><i>✓</i>朝起きたときから腰が重だるい</div>
+      <div class="check"><i>✓</i>頭痛がして、仕事に集中できない</div>
+      <div class="check"><i>✓</i>猫背や巻き肩が気になっている</div>
+      <div class="check"><i>✓</i>強くもまれるのは苦手</div>
+    </div>
+    <p class="answer serif">ひとつでも当てはまったら、<br><b>原因は「姿勢のクセ」</b>かもしれません。</p>
+  </div>
+</section>
+
+<section id="reason">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">REASON</div><h2 class="serif">こもれびが選ばれる3つの理由</h2></div>
+    <div class="reasons">
+      <div class="reason"><div class="num">01</div><h3>毎回の姿勢チェックで<br>変化が目に見える</h3><p>施術の前後で姿勢を撮影して比較。どこがどう変わったかを一緒に確認できるので、通う意味が実感できます。</p></div>
+      <div class="reason"><div class="num">02</div><h3>ボキボキしない<br>やさしい施術</h3><p>筋肉と関節をゆっくり緩めるソフトな手技が中心。強い刺激が苦手な方や、整体がはじめての方も安心です。</p></div>
+      <div class="reason"><div class="num">03</div><h3>家でできる<br>1分セルフケア付き</h3><p>デスクでもできる簡単なストレッチをお伝えします。施術の効果を長持ちさせ、通院回数を減らすのが目標です。</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="flow-sec" id="flow">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">FLOW</div><h2 class="serif">初回の流れ（約60分）</h2></div>
+    <div class="flow">
+      <div class="step"><h3>カウンセリング</h3><p>お悩みや生活習慣を丁寧にお聞きします。</p></div>
+      <div class="step"><h3>姿勢チェック</h3><p>立ち姿を撮影し、クセの原因を見つけます。</p></div>
+      <div class="step"><h3>施術</h3><p>原因に合わせて、やさしく全身を整えます。</p></div>
+      <div class="step"><h3>セルフケア指導</h3><p>変化を確認し、家でのケアをお伝えします。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="price">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">PRICE</div><h2 class="serif">料金</h2></div>
+    <div class="price-grid">
+      <div class="price pop"><span class="tag">初回限定</span><h3>体験コース（60分）</h3><div class="yen">¥3,980<small>（税込）</small></div><ul><li>カウンセリング</li><li>姿勢チェック・撮影</li><li>全身調整</li><li>セルフケア指導</li></ul></div>
+      <div class="price"><h3>通常コース（50分）</h3><div class="yen">¥7,700<small>（税込）</small></div><ul><li>姿勢チェック</li><li>全身調整</li><li>回数券（5回）¥34,000</li><li>各種キャッシュレス決済対応</li></ul></div>
+    </div>
+    <p class="price-note">※ 体験コースは1日3名様まで。ご予約はお早めに。</p>
+  </div>
+</section>
+
+<section class="voices">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">VOICE</div><h2 class="serif">お客様の声</h2></div>
+    <div class="voice-grid">
+      <div class="voice"><div class="who"><div class="avatar" style="background:#4f7a5a">S</div><div>30代・事務職<small>肩こり・頭痛</small></div></div><p>写真で姿勢を比べてもらえるのがわかりやすかったです。教わったストレッチを続けたら、夕方の頭痛が減りました。</p></div>
+      <div class="voice"><div class="who"><div class="avatar" style="background:#d98b4f">K</div><div>40代・エンジニア<small>腰痛</small></div></div><p>強くもまれるのが苦手でしたが、ここは本当にやさしい施術。座り方のアドバイスも具体的で助かっています。</p></div>
+      <div class="voice"><div class="who"><div class="avatar" style="background:#8a6d4f">M</div><div>20代・デザイナー<small>猫背・巻き肩</small></div></div><p>仕事帰りに寄れる時間までやっているのがうれしい。個室なので周りを気にせず相談できました。</p></div>
+    </div>
+    <p class="disclaim">※ サンプルのため架空の声です。感想には個人差があります。</p>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">FAQ</div><h2 class="serif">よくある質問</h2></div>
+    <div class="faq">
+      <details><summary>どんな服装で行けばいいですか？</summary><p>動きやすい服装がおすすめです。お着替え（無料）もご用意しているので、お仕事帰りでもそのままお越しください。</p></details>
+      <details><summary>どのくらいのペースで通えばいいですか？</summary><p>状態によりますが、最初の1か月は週1回、その後は2〜4週に1回が目安です。無理な回数券の勧誘はしません。</p></details>
+      <details><summary>健康保険は使えますか？</summary><p>当院の施術は保険適用外の自費施術となります。</p></details>
+      <details><summary>予約の変更・キャンセルはできますか？</summary><p>前日までにLINEかお電話でご連絡ください。当日キャンセルの場合もまずはご相談ください。</p></details>
+    </div>
+  </div>
+</section>
+
+<section id="access" style="padding-top:0">
+  <div class="wrap">
+    <div class="sec-head"><div class="en">ACCESS</div><h2 class="serif">アクセス</h2></div>
+    <div class="access">
+      <div class="map"><span>※ 実際の制作時はGoogleマップを埋め込みます</span></div>
+      <div class="info"><dl>
+        <dt>住所</dt><dd>〇〇県〇〇市〇〇町1-2-3 こもれびビル2F</dd>
+        <dt>アクセス</dt><dd>〇〇駅 東口から徒歩3分</dd>
+        <dt>営業時間</dt><dd>平日 10:00〜21:00<br>土日祝 9:00〜18:00</dd>
+        <dt>定休日</dt><dd>水曜日</dd>
+        <dt>電話</dt><dd>000-0000-0000</dd>
+      </dl></div>
+    </div>
+  </div>
+</section>
+
+<div class="cta" id="cta">
+  <h2 class="serif">まずは体験コースで、<br>姿勢のクセを知ることから。</h2>
+  <p>初回限定 ¥3,980（通常 ¥7,700）・LINEなら24時間受付</p>
+  <a href="#" class="btn btn-line">LINEで予約する</a>
+</div>
+
+<footer>© 整体院 こもれび（架空の店舗・制作サンプル）</footer>
+
+<div class="mobile-cta">
+  <a href="#cta" class="btn btn-tel">電話する</a>
+  <a href="#cta" class="btn btn-line">LINEで予約</a>
+</div>
+</body>
+</html>
